@@ -1,0 +1,55 @@
+{
+  "cpu": "12th Gen Intel(R) Core(TM) i5-12400F",
+  "logical_processors": 12,
+  "visible_physical_memory_bytes": 34212790272,
+  "operating_system": "Windows-10-10.0.19045-SP0",
+  "primary_AP_replay_checks": [
+    [
+      "email",
+      "metrics",
+      1533
+    ],
+    [
+      "email",
+      "coverage",
+      42
+    ],
+    [
+      "email",
+      "sampling",
+      45
+    ],
+    [
+      "email",
+      "validation",
+      54
+    ],
+    [
+      "email",
+      "matching",
+      21
+    ],
+    [
+      "mathoverflow",
+      "metrics",
+      18
+    ],
+    [
+      "mathoverflow",
+      "coverage",
+      6
+    ],
+    [
+      "mathoverflow",
+      "sampling",
+      45
+    ],
+    [
+      "mathoverflow",
+      "validation",
+      12
+    ]
+  ],
+  "sklearn_AP_comparisons": 200,
+  "largest_AP_difference_allowed": 1e-12
+}

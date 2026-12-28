@@ -1,0 +1,10 @@
+{
+  "estimate": -0.000577625502011975,
+  "lo": -0.0011592245950897697,
+  "hi": -3.604341053947066e-05,
+  "eligible": 89264,
+  "matched_positive": 147,
+  "all_positive": 893,
+  "eligible_days": 20,
+  "effective_replicates": 3000
+}

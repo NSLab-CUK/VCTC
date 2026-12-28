@@ -1,0 +1,6 @@
+{
+  "dataset": "email",
+  "url": "https://snap.stanford.edu/data/email-Eu-core-temporal.txt.gz",
+  "bytes": 1683428,
+  "sha256": "f6cc93249978e59d1aba111b55ea10ec553917419a3be1210012b5db3580efa6"
+}

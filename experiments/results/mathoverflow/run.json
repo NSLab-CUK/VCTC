@@ -1,0 +1,40 @@
+{
+  "dataset": "mathoverflow",
+  "source_sha256": "1e160dcd3e685f7467f4869451899bae0299016080ae994895a900b57812ca78",
+  "H": 7.0,
+  "days": [
+    [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    [
+      13,
+      14
+    ],
+    [
+      15,
+      16,
+      17
+    ]
+  ],
+  "sample_seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "n_training_draws": 1,
+  "elapsed_seconds": 11.86290760000702,
+  "python": "3.12.14",
+  "numpy": "2.5.4",
+  "sklearn": "1.9.1",
+  "logical_cpus": 12,
+  "platform": "Windows-10-10.0.19045-SP0",
+  "blas_threads": 1,
+  "sampled_peak_working_set_bytes": 835260416
+}
