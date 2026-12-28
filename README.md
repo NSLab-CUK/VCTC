@@ -1,4 +1,6 @@
-# VCTC: Variance-Calibrated Temporal Closure for Dynamic Link Prediction
+# Exact Conditional Moments of Two-Step Closure in Directed Temporal Graphs
+
+Official research repository for Variance-Calibrated Temporal Closure (VCTC).
 
 ## 1. Overview
 
