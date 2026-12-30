@@ -1,0 +1,20 @@
+\begin{table*}[t]
+\caption{First-link metrics for A1 and A4. The first four rows use the synthetic processes. The remaining rows use the late periods. MathOverflow uses the cap of 100 negatives per source and state. ECE uses ten equal-width probability bins and was recorded only for the observed graphs.}\label{tab:metrics5}
+\centering\footnotesize\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.1}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrr@{}}
+\toprule
+Graph or process & Model & AP & ROC AUC & Recall@20 & NDCG@20 & Brier score & ECE\\
+\midrule
+Closure & A1 & 0.156011 & 0.708723 & 0.920075 & 0.541172 & $3.880\times10^{-3}$ & --\\
+Closure & A4 & 0.154083 & 0.706272 & 0.926325 & 0.542258 & $3.845\times10^{-3}$ & --\\
+No closure & A1 & 0.019547 & 0.577794 & 0.941078 & 0.399061 & $4.194\times10^{-3}$ & --\\
+No closure & A4 & 0.021409 & 0.573949 & 0.943625 & 0.400775 & $4.194\times10^{-3}$ & --\\
+CollegeMsg & A1 & 0.006665 & 0.947520 & 0.389822 & 0.291272 & $2.932\times10^{-6}$ & $1.118\times10^{-5}$\\
+CollegeMsg & A4 & 0.007552 & 0.947502 & 0.389363 & 0.289400 & $2.796\times10^{-6}$ & $1.321\times10^{-5}$\\
+Email & A1 & 0.001744 & 0.901662 & 0.551370 & 0.223756 & $6.021\times10^{-7}$ & $1.637\times10^{-5}$\\
+Email & A4 & 0.001700 & 0.901102 & 0.551370 & 0.224740 & $6.024\times10^{-7}$ & $1.578\times10^{-5}$\\
+MathOverflow & A1 & 0.005311 & 0.948878 & 0.704851 & 0.452264 & $3.170\times10^{-7}$ & $8.083\times10^{-7}$\\
+MathOverflow & A4 & 0.005250 & 0.948851 & 0.704487 & 0.451625 & $3.124\times10^{-7}$ & $8.011\times10^{-7}$\\
+\bottomrule
+\end{tabular*}
+\end{table*}
