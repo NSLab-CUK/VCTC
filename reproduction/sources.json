@@ -1,0 +1,161 @@
+{
+  "inputs": {
+    "CollegeMsg.txt.gz": "50ae2d98ed3bad9ddb18dbd495a89e5e10cfb8f7e86932827db29fc41b41f9fa",
+    "email-Eu-core-temporal.txt.gz": "f6cc93249978e59d1aba111b55ea10ec553917419a3be1210012b5db3580efa6",
+    "sx-mathoverflow-a2q.txt.gz": "1e160dcd3e685f7467f4869451899bae0299016080ae994895a900b57812ca78"
+  },
+  "sources": [
+    {
+      "name": "Base3",
+      "repository": "https://github.com/ekmpa/Base3",
+      "commit": "f3b0d95efd844a4494c49893125f472633394598",
+      "url": "https://raw.githubusercontent.com/ekmpa/Base3/f3b0d95efd844a4494c49893125f472633394598/Base3.py",
+      "target": "external/Base3",
+      "cache": "Base3.py",
+      "files": {
+        "Base3.py": "57b9bbcb71483a072469f5ecf8df8d1cf3bb90c4c19401110ae75d117f725e90"
+      }
+    },
+    {
+      "name": "Sequential-Link-Prediction",
+      "repository": "https://github.com/hexie1995/Sequential-Link-Prediction",
+      "commit": "ef085886e247b001ec4a49ef0f3c829999dc3e0e",
+      "url": "https://raw.githubusercontent.com/hexie1995/Sequential-Link-Prediction/ef085886e247b001ec4a49ef0f3c829999dc3e0e/TOLP.py",
+      "target": "external/Sequential-Link-Prediction",
+      "cache": "TOLP.py",
+      "files": {
+        "TOLP.py": "5615bbc9b9e67956d086350fd9853ff427ef5b0744d247b71c015d61372e9ed4"
+      }
+    },
+    {
+      "name": "DyGLib",
+      "repository": "https://github.com/yule-BUAA/DyGLib",
+      "commit": "3aacc36b94b8d2d8293d70a74fdf6d39089b4163",
+      "url": "https://codeload.github.com/yule-BUAA/DyGLib/zip/3aacc36b94b8d2d8293d70a74fdf6d39089b4163",
+      "target": "deep_baselines/vendor/DyGLib-3aacc36b94b8d2d8293d70a74fdf6d39089b4163",
+      "cache": "DyGLib.zip",
+      "archive_sha256": "1c4f9053b523457a7b58144bb9ca50976eb5c92e646c5ceaf72cb0f198d413e3",
+      "files": {
+        "LICENSE": "24d69467ed699619c319a1de89377685ac519587c77b1d256734eb2f26b4d8d0",
+        "evaluate_link_prediction.py": "e300dc96f19465471733122cc86933e7dd38a265c9025ee974c072a7fad35af6",
+        "evaluate_models_utils.py": "a4eb17673f903aa4aa55aad754f5532858901b3673821d039972eaa1407e5c5e",
+        "evaluate_node_classification.py": "c776d816ff5d1fd3560701eb7bc4c94f769a19dd8ac0d9ce1aded8d6306428ea",
+        "models/CAWN.py": "310b124f35478a6624f487bed01e09eea19ef7dd06ec658415286884bc336352",
+        "models/DyGFormer.py": "0e1598f1f059500a1521e40f457c0e8c11724efb593bb2112aebc28c325e0b32",
+        "models/EdgeBank.py": "4531df39f4ca8a60b3bf9dcffb4f673d4234d3b32d19e5428df3f1bb8e60cbe9",
+        "models/GraphMixer.py": "0a36beaf2d3ee331977c3b3f488af6b94256cb0434e1175adb24cdca8a8a09fb",
+        "models/MemoryModel.py": "b72a84f25e626791173265c33da88300f6724513917be898c4956655bc9cc266",
+        "models/TCL.py": "477d929aa0a4c89daad829fc4681c1ff92188100443ab3e10c4ddf0db79c41cc",
+        "models/TGAT.py": "e55b84ed4d381ad865157f40b5e44ef5d0dbaac8ead936e40862fa6fd93600ea",
+        "models/modules.py": "647da1e52595a33279a9f8018d0651112b94cbbe7e4da853996304997fa41b82",
+        "preprocess_data/data_statistics.py": "16f2f29a856ae33712bce7ef2c5938b440e54fd7c8303570024023248a5f70ac",
+        "preprocess_data/preprocess_all_data.py": "4254087d263235eaf20ccef4ba25130118cbadeefe634fa5c147d5d5cab468d5",
+        "preprocess_data/preprocess_data.py": "f37c2c3dfef6b7d59b7ebccb616f842373cc8c55c6effb149976476808ba0fc0",
+        "train_link_prediction.py": "6e357af492dc6100932d255ebe21ea6b28d1c0a82c005878eca779631e7ff4f3",
+        "train_node_classification.py": "4908689745e6d8b9735bcf71f7ebcbef60633c720aa093637055aef16f5d00b2",
+        "utils/DataLoader.py": "18d9e96dba362b970945e2a8efa3787cbfdc3183cd916e2400071684f41d51ab",
+        "utils/EarlyStopping.py": "36a476aca30b7bc2efa71ee63218e09fa0ca67479b8f6ee247e7283a8c7db6cc",
+        "utils/load_configs.py": "da0d8f4db0ff7e53d7d8f8d15b5f56f1202d93d30d07c930d0b6a535464c1966",
+        "utils/metrics.py": "648f80a7fda3eeaacb451bc3971610b040cc167240eeaa08e5bee40afb0f8e21",
+        "utils/utils.py": "71cfe633228cf069dd39f2fca0dc5f65f474f751868d38d0b030afda6852d64a"
+      }
+    },
+    {
+      "name": "TGN",
+      "repository": "https://github.com/twitter-research/tgn",
+      "commit": "d55bbe678acabb9fc3879c408fd1f2e15919667c",
+      "url": "https://codeload.github.com/twitter-research/tgn/zip/d55bbe678acabb9fc3879c408fd1f2e15919667c",
+      "target": "deep_baselines/vendor/tgn-d55bbe678acabb9fc3879c408fd1f2e15919667c",
+      "cache": "TGN.zip",
+      "archive_sha256": "1dcc283d812aa349ce9ab83ff4e214507345d790e0cde77cba755bd2fdb0117c",
+      "files": {
+        "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "evaluation/evaluation.py": "8fa815e2ec42b7fadd7a3db05ada9c414ad2e4f48cb5bee3ec91fc13c705dd19",
+        "model/temporal_attention.py": "3b38739d22935073867c962887b0aa2f1daf6b229405739bcb534fdd24bdee7a",
+        "model/tgn.py": "c1a2b9124ad5573a6002da2a6bb2a14bf86cef4e5db3648bce539811e0156529",
+        "model/time_encoding.py": "ac87404ccd2b126ff895a84306948a5c7b5ca1ba908deba1386e0cf727493a73",
+        "modules/embedding_module.py": "c3f473989083b0b188f811ed88edfe5b0430a8a4e2e49747884c3c2a43f5c9d3",
+        "modules/memory.py": "6bed733f666bb3c491b4a3b1ae2c012e1a3c4d0cc9b0e97848fefc5493a2e75d",
+        "modules/memory_updater.py": "3e87a61db539b0ef8fdd6773f94bab84861fa9896da5f4c749e746dde39073e9",
+        "modules/message_aggregator.py": "65423af04a6525eac6c97b7e92300d49f44e23dafa97a3a21e33f92c55335488",
+        "modules/message_function.py": "b9525a3458663f025a9effd42afc779250198a0243a7db15c386096a7c4b2c74",
+        "train_self_supervised.py": "ad592a2e3785b163aea9f579002880c7eec010dd41064619827930e78a27aa19",
+        "train_supervised.py": "cc890c06d96cef5325632358db5fe1371c48bc21847082087aaeac5f6eda73ec",
+        "utils/data_processing.py": "1c5ea765620e64b27238b5631253ae918ff125341cac5a7bbe40369b5f81439c",
+        "utils/preprocess_data.py": "b4f55659708cce71f6028a8d83899e6dccdbc076729be7d932ad870743e15931",
+        "utils/utils.py": "1498a1bfb3cb7ab44fa0d8af9aa21854c191bd6392daac7e9ff818cf2236ab23"
+      }
+    },
+    {
+      "name": "TPNet",
+      "repository": "https://github.com/lxd99/TPNet",
+      "commit": "7dd0cf49695a581c5c541baeda47c1b5e98e8748",
+      "url": "https://codeload.github.com/lxd99/TPNet/zip/7dd0cf49695a581c5c541baeda47c1b5e98e8748",
+      "target": "deep_baselines/vendor/TPNet-7dd0cf49695a581c5c541baeda47c1b5e98e8748",
+      "cache": "TPNet.zip",
+      "archive_sha256": "61e3784d09ecf24d236be1363aaffbe2bec56292d194a73a9e7f61b564634b32",
+      "files": {
+        "LICENSE": "005dd4dc61f99e162ea325b3c79e373400852931ef16d4554b92bb482b9b1056",
+        "evaluate_link_prediction.py": "b35213a60b334300e8180f812833ca9b20d81e8db039cd435ca0db9261e70621",
+        "evaluate_models_utils.py": "c6859a140f82476c4c3bbd9211cd5fcb0ce058138eb65429433e49fa1c3f6cf1",
+        "models/CAWN.py": "802a3bd4ff359780cf0230d095ae7a78d6b6bec36a2edd4942bb57e452e9f054",
+        "models/DyGFormer.py": "0e1598f1f059500a1521e40f457c0e8c11724efb593bb2112aebc28c325e0b32",
+        "models/EdgeBank.py": "4531df39f4ca8a60b3bf9dcffb4f673d4234d3b32d19e5428df3f1bb8e60cbe9",
+        "models/GraphMixer.py": "14710fea61610dd2df79e46c92589f22895a23136da55859004a5296800ce62d",
+        "models/MemoryModel.py": "8c942bc9c3ab786d6a0cc6344cf8456eab70d8083f67da72c0e139ab7416d4ae",
+        "models/NAT.py": "bdc75c4caaa300c383d533497862cce82d6bbb87e41b80b4dcc54690477c1607",
+        "models/TCL.py": "477d929aa0a4c89daad829fc4681c1ff92188100443ab3e10c4ddf0db79c41cc",
+        "models/TGAT.py": "a3b4cca14f04088f3b8f52228ba05962b6583625f23c529a9c44763ed3cbefc4",
+        "models/TPNet.py": "e724930ea7f38ebf04797e10350a77ba2a690572f24a4c8deea2eda0807a7df3",
+        "models/modules.py": "8f42c6733b7ffaa5e961ce3163e12c80ba24f25b9e21162243664ad31682513a",
+        "preprocess_data/data_statistics.py": "16f2f29a856ae33712bce7ef2c5938b440e54fd7c8303570024023248a5f70ac",
+        "preprocess_data/preprocess_all_data.py": "4254087d263235eaf20ccef4ba25130118cbadeefe634fa5c147d5d5cab468d5",
+        "preprocess_data/preprocess_data.py": "f37c2c3dfef6b7d59b7ebccb616f842373cc8c55c6effb149976476808ba0fc0",
+        "train_link_prediction.py": "b1b2a53e1b9492094610096f6917a3c3e71282d8a0f795d47e7e533fd09ad029",
+        "utils/DataLoader.py": "20bb116c975b12479099853c29ce03edbffad713ba9e979e901fd079e101223a",
+        "utils/EarlyStopping.py": "b8cf8ff930bebef8f016c8f0cf35a47c4ad70461330a8e60ee574971b9ed2f39",
+        "utils/load_configs.py": "4ef3563830dc7e6e8e289041991fd2be0c5cc2a7a51b3aad4cc6e063f278652e",
+        "utils/metrics.py": "1b0cdf8b95e8d7313d6da3b5c9c80e0dbfaf661911694f587247fc67aa0cc1da",
+        "utils/utils.py": "d64d6197a9481d79230c3c8448bd5dcb6e71dfd1c9136be740d1539f0c002aa9"
+      }
+    },
+    {
+      "name": "TempME",
+      "repository": "https://github.com/Graph-and-Geometric-Learning/TempME",
+      "commit": "d241a24b859196e9768bc8f8b1490e82da33c477",
+      "url": "https://codeload.github.com/Graph-and-Geometric-Learning/TempME/zip/d241a24b859196e9768bc8f8b1490e82da33c477",
+      "target": "deep_baselines/vendor/TempME-d241a24b859196e9768bc8f8b1490e82da33c477",
+      "cache": "TempME.zip",
+      "archive_sha256": "cef759704a17aa4be19464d01a7a775f502366e488fef03a25a0b0b7c2c65737",
+      "files": {
+        "GraphM/__init__.py": "a8e40382298bc605e90853cf246e8f3bc92ccbab03efe0904e48373a41494d4e",
+        "GraphM/graphmixer.py": "3caad6f203c185c2085f03e89858776abb9e2e5baeb214dfb1c0da26f488d157",
+        "LICENSE": "c03d826ed0bfad5671407081c5ccac3f8eb6035847d27f23582604e92a1c591d",
+        "TGAT/TGAT.py": "68dbf8f91728a9f14a827b520df29a4bca5099ae8a356753f49fa8a63accd2ba",
+        "TGAT/__init__.py": "5145bef0adc1fa6bed63736270f562bb67ef351fd383aad44715e7881493ea3a",
+        "TGN/__init__.py": "24bf79ebcdbf4db3f21f27bbf44cd98288e5aa66304346204e85928b1726dd8b",
+        "TGN/modules/__init__.py": "67654b02526951e648f4a0201e56b422e965072b59c5d66cff39ec9f765c505b",
+        "TGN/modules/embedding_module.py": "0d54c7fd4495de421f155ce147346779a7eca75ed8031316d3ccb9caa4ce33a0",
+        "TGN/modules/graph.py": "a940fddc6b6ee5c9001d713e327d5340fc89324fc1b82026918b398ade27c64f",
+        "TGN/modules/memory.py": "dc0f46f3afec3101853da97516ce2cce5ed2c3eb5f8f33fe91ade35cc659a536",
+        "TGN/modules/memory_updater.py": "4415a5c6c7a8e12fff5c65c05caf5e18bbda4be43b565614c2e4c888cc0f3d21",
+        "TGN/modules/message_aggregator.py": "8fdac58d06d87b1f02de73284bd5110de02f3f045a74a477793c6fdc8422a0e8",
+        "TGN/modules/message_function.py": "3e88e53150a8fc4fa9a1b5d54bef2b1dc2314881665f087047318603d9f1d146",
+        "TGN/modules/sample.py": "95124cc6199f789b9e6ea539681f714d100829efcf2d1953f2537ee5190e3491",
+        "TGN/modules/utils.py": "3ba3912ce6edcacb4e28a0d79ed50906410b4ab4821df2f9d0242021d3fbbf76",
+        "TGN/tgn.py": "9c92ca485838fbde9c557f9e015d3963f09c0bd60ec36b4a170cd2a79028d9e0",
+        "enhance_main.py": "cb17d791102e49c4cb6c8d608a3325bda200d86965625a47ae06fb403a6089ea",
+        "learn_base.py": "e9f5fd29aefafb78dd40e71aae4dad240487b353ddf9791c0c8013665305c889",
+        "models/__init__.py": "6e79870bae306080e3ece0a3546e2708fa7cb072a935e977000da2b34bf4eb37",
+        "models/explainer.py": "ebe555a0adb0ff990a11600802da45777fd50d30a5cf0c28f1887e7a0d5f2f89",
+        "processed/data_preprocess.py": "c8f2d0b3a74303fe6ac41328743cb2f0736267562bd04597bfc421ca160f1210",
+        "temp_exp_main.py": "2c3fa3ee4854ac4b27f1ef516184ceefbefd1984d9114597bf45b9394c2d3b22",
+        "utils/__init__.py": "c750b5a0b50ae5fdc325c3751b4ea84b3e8b5457beecf2c6e05ebf151a4c9d15",
+        "utils/batch_loader.py": "cc79d030bb444eb11da4b3fd7886bd7bd6c97590f6bbb4097bc4f97aa8f84aaf",
+        "utils/graph.py": "35d492a43ef23f814a9b272b51ce388642437b640657d6199fdaeff55c8ea6ef",
+        "utils/null_model.py": "6934fc73865605b4e48ef1e8ffa9fadb98edbe15c6cbcc94bde45873df3a0fc2"
+      }
+    }
+  ]
+}

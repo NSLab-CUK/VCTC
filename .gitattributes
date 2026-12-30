@@ -1,0 +1,2 @@
+analysis/inputs/*.csv text eol=lf
+advanced_baselines/deep_baselines/records/*.csv text eol=lf

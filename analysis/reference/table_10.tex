@@ -1,0 +1,14 @@
+\begin{table*}[!t]
+\caption{Forward pair--windows from training and validation for seed 11 and both history states at $W=30H$. For $Q>0$ we report the count with zero mean and the percentage with zero variance. Quantiles and tail percentages of $R=V/\mu$ give equal weight to the $N$ records with $\mu>0$. The upper panel compares $V$ with the Poisson-type variance approximation $\mu$. In the lower panel, the first five numeric columns average the indicated ratios over the same $N$ records. $V_{\rm ind}$ uses independent Poisson cells and $V_{\rm diag}$ sums the individual binary cell variances.}\label{tab:ratios}
+\centering\footnotesize\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.13}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrrrr@{}}
+\toprule
+Graph & All & $Q>0$ & $\mu=0$ & $V=0$ (\%) & $N$ & $P_{10}$ & $P_{50}$ & $P_{90}$ & $R<0.5$ (\%) & $R>2$ (\%)\\
+\midrule
+CollegeMsg & 161,022 & 27,824 & 59 & 0.216 & 27,765 & 0.186 & 0.369 & 0.708 & 75.42 & 0.76\\
+Email & 1,476,495 & 753,807 & 1260 & 0.171 & 752,547 & 0.259 & 0.423 & 0.781 & 66.20 & 0.53\\
+MathOverflow & 354,984 & 21,806 & 421 & 1.967 & 21,385 & 0.129 & 0.238 & 0.364 & 98.14 & 0.00\\
+\bottomrule
+\end{tabular*}
+\input{generated/table_10_variance}
+\end{table*}

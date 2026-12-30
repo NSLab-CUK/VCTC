@@ -1,0 +1,4 @@
+contrast,N,fit1,fit4,par1,par4,sign_flip
+objective,20,14,16,14,16,2
+pooled_draw,10,5,3,5,3,2
+daily_draw,10,2,1,2,1,0

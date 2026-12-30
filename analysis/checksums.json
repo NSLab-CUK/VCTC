@@ -1,0 +1,23 @@
+{
+  "college_models.csv": "887621d29f3f937d35fbd7bbde94f2733e4f25bb41bcddbceec0badbe2a3f7eb",
+  "college_test.csv": "5ed1e93f7033292c7d0678d794e1fbbfa8c387c1894bf3776a3ae1df6dcce9ce",
+  "counts_college.csv": "98b2cb4bcbdea837c1a046a54bd79769a0e751c7edb3a466c031d52800caf621",
+  "counts_email.csv": "514e989ec2cb41be62f407d99c02ee766bcdb4f9d3ab32f1c52455f3024255e7",
+  "counts_mathoverflow.csv": "19e9d193c18eb94c2c10489f81deb149547aa45520d2fea67ba9c25ef5c6f4b0",
+  "first_link_windows.csv": "015d3d4fb80f637600bc1e37d6c3345fe528d93ab24a9193385b7f0232fe6973",
+  "metrics_college.csv": "045f5902a8c029030d5a56ab809a3481d4064cc5cf8d46a5a63571b12e475a7c",
+  "metrics_email.csv": "81b9a73fe08cbdf0a57d52d9c3ef13072ab94316a20f48abed7a26282571770c",
+  "metrics_mathoverflow.csv": "bd735e6b2250a95e4d81663f81141d972d2c43d9c1a2b0ec093d2e1221347f44",
+  "metrics_synthetic.csv": "1efb349fc36da853686ca1ba9705c2c037a470c7443d08cdaa3e76e690dee40f",
+  "moments_college.npz": "63982c50723645bd57b1b1cb8cf35f029d46dab2cf56f4d21ce2daa163244002",
+  "moments_email.npz": "1bb7ec6c3ab734e93d69b95b3828692706f37d0d600162138a073cd510817346",
+  "moments_mathoverflow.npz": "17eb22a10c94bbbc30ebd6995be54c0e26a4a9a7301ea34f10857b9abaa81a01",
+  "support_college.npz": "0ade007345d4b271958cd8e778609ccab25f56bfc6292ee634e42fb9a38f626b",
+  "support_email.npz": "72ecbed5d1d1db0351ceb3379815bf9b0f6c4b23f4b77b63fa796728c2ac8eda",
+  "support_mathoverflow.npz": "64bbe9aca3ce54274bb91c88c5a86ee98a00e733fe4f8885ae16139028f8e344",
+  "validation_11.npz": "ebe772fd79eb3a058f6472ffd0679ea3da3776ca4614f44e98212c94b3fb3ed1",
+  "validation_22.npz": "784ba183e2fe281bff8d817ab6989a6fdc1b154d6e6b942473d87fcf77157282",
+  "validation_33.npz": "15adf4f75403a0559e859528edd63e431016fd87043dde52bc75b83223698d1d",
+  "validation_44.npz": "f5ee112a1c6d7e06a1b371282000a202fbadac5b72dbcc453e54472707382a5d",
+  "validation_55.npz": "9e14a3d79961a9fcf031cabe8c2596294e2966832cecdeff324158f06dcae40c"
+}
