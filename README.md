@@ -4,7 +4,7 @@ Variance-Calibrated Temporal Closure (VCTC) measures directed two-step closure r
 
 ## Reproduce the article tables
 
-The companion archive is **VCTC-reproduction.zip**. It uses the same paths as this repository. All commands below start in the project root or the extracted archive root. The scripts for the two replays work offline once NumPy is installed. Neither replay requires training.
+The companion archive is available for download at [**VCTC-reproduction.zip**](https://github.com/NSLab-CUK/VCTC/releases/download/v1.0.0/VCTC-reproduction.zip). It uses the same paths as this repository. All commands below start in the project root or the extracted archive root. The scripts for the two replays work offline once NumPy is installed. Neither replay requires training.
 
 | Material | Exact location |
 |---|---|
